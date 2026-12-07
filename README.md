@@ -1,6 +1,6 @@
 # Read the Room
 
-一个用于多机格 AI 助手的上下文感知交互 Skill（Claude Agent Skills / ChatGPT Personal Skills 标准）。
+一个用于 AI 助手/agent 的上下文感知交互 Skill（Claude Agent Skills / ChatGPT Personal Skills 标准）。
 
 ## 这是什么
 
