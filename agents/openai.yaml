@@ -1,0 +1,7 @@
+interface:
+  display_name: "Read the Room"
+  short_description: "依据明确上下文选择交互模式，检查关键前提，以最轻必要介入推进对话"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
